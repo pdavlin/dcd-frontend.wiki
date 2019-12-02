@@ -1,5 +1,5 @@
 ## Function Listing
-### AppContextProvider
+### AppContextProvider()
 /**
 Creates application context provider to manage state across application
 
@@ -19,5 +19,5 @@ extra reloads of polygon data.
 
 @returns `AppContextProvider` component
 
-### useAppContext
+### useAppContext()
 Makes AppContextProvider available for use in child function/js.
